@@ -1,222 +1,204 @@
-# Mini-Agentic: Autonomous Task Management Prototype
+# Mini-Agentic: AI-Driven Autonomous Task Orchestration for Threat Intelligence
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![AI](https://img.shields.io/badge/AI-Agentic%20Systems-purple)
-![Research](https://img.shields.io/badge/Research-PhD%20Prototype-green)
+![Cybersecurity](https://img.shields.io/badge/Application-Threat%20Intelligence-red)
+![Research](https://img.shields.io/badge/Research-AI%20Systems-green)
 ![Status](https://img.shields.io/badge/Status-Experimental-orange)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-A **Proof of Concept (PoC)** exploring **Agentic AI for Autonomous Task
-Management**.
+A **research-driven AI prototype** exploring how **agentic systems can power autonomous threat intelligence, OSINT monitoring, and risk assessment workflows**.
 
-This project demonstrates how **multi-agent architectures** can evolve
-beyond rigid rule-based automation into adaptive autonomous systems
-capable of managing digital tasks independently.
+This project demonstrates how **multi-agent AI architectures** can transition from static automation into **adaptive, scalable, and intelligent systems** capable of operating in **dynamic and security-critical environments**.
 
-The prototype investigates the **Agentic Gap** --- the gap between an
-agent's intent and its ability to reliably execute tasks in dynamic
-environments.
+---
 
-------------------------------------------------------------------------
+# Project Relevance
 
-# Project Vision
+This prototype aligns with next-generation **AI-driven cyber intelligence platforms**, where:
 
-Traditional automation
+* Autonomous agents continuously monitor open-source intelligence (OSINT)
+* Systems dynamically assess threats and prioritise risks
+* AI supports analysts by reducing manual workload and improving response time
+* Decision-making remains **transparent, explainable, and ethically aligned**
 
-Rules → Script → Task
+The project directly reflects challenges in **enterprise and government security environments**, similar to those addressed by **intelligence service providers**.
 
-Agentic automation
+---
 
-Goal → Agent Reasoning → Dynamic Task Execution
+# Core Concept: The Agentic Gap
 
-Agents evaluate tasks, prioritize work dynamically, execute
-autonomously, and recover from errors --- behaving like a **digital
-autonomous colleague** rather than a scripted bot.
+The system explores the **Agentic Gap**:
 
-------------------------------------------------------------------------
+> The gap between an AI system’s intended objective and its ability to reliably execute tasks in real-world, uncertain environments.
+
+Bridging this gap is critical for:
+
+* Autonomous threat monitoring systems
+* Real-time risk assessment platforms
+* Scalable AI-driven security operations
+
+---
 
 # System Architecture
 
-Controller--Worker Multi-Agent Architecture
+**Controller–Worker Multi-Agent Framework**
 
-Global Controller (main.py) │ ├── Worker Agent A ├── Worker Agent B └──
-Worker Agent C
+* **Global Controller (main.py)**
+  Orchestrates system-wide decision-making and recovery strategies
 
-Task Logic Engine (logic.py)
+* **Worker Agents (agents.py)**
+  Execute distributed tasks such as:
 
-------------------------------------------------------------------------
+  * Data ingestion (OSINT streams)
+  * Monitoring and anomaly detection
+  * Risk classification
 
-# Repository Structure
+* **Task Logic Engine (logic.py)**
+  Implements **dynamic prioritisation and utility-based decision-making**
 
-mini-agentic/
+* **Communication Protocols (protocols.py)**
+  Structured messaging using **Pydantic schemas** for reliability and extensibility
 
-main.py --- Global controller responsible for orchestration\
-agents.py --- Worker agents responsible for task execution\
-logic.py --- Task prioritization and utility scoring\
-protocols.py --- Pydantic schemas for structured communication
+---
 
-------------------------------------------------------------------------
+# Intelligent Task Allocation
 
-# Research Methodology
+The system introduces **adaptive task orchestration**, inspired by reinforcement learning:
 
-This repository implements a **three-phase research framework**.
+Agents evaluate:
 
-Phase I --- Architectural Synthesis\
-Phase II --- Algorithmic Optimization\
-Phase III --- Empirical Validation
+* Task value (e.g., threat severity)
+* Execution cost (compute/time/resources)
+* System efficiency
+* Agent capability
 
-------------------------------------------------------------------------
+This enables:
 
-# Phase I --- Architectural Synthesis
+* Dynamic reallocation under failure conditions
+* Scalable workload balancing
+* Autonomous recovery mechanisms
 
-Core system architecture for agent collaboration.
+---
 
-Global Controller\
-Implemented in `main.py`
+# Research Framework
 
-Worker Agents\
-Implemented in `agents.py`
+## Phase I — Architectural Design
 
-Communication Protocols\
-Implemented using **Pydantic models** in `protocols.py`
+* Multi-agent coordination framework
+* Modular, extensible system design
+* Structured inter-agent communication
 
-------------------------------------------------------------------------
+## Phase II — Algorithmic Optimisation
 
-# Phase II --- Algorithmic Optimization
+* Utility-based task prioritisation
+* Policy-inspired decision logic
+* Adaptive execution strategies
 
-Dynamic Task Allocation implemented in `logic.py`.
+## Phase III — Empirical Evaluation
 
-Utility scoring inspired by reinforcement learning techniques such as
-**policy optimization**.
+* Simulation via **Digital Twin environments**
+* Testing system robustness under failures
+* Measuring recovery and reliability
 
-Task prioritization considers:
-
--   task value
--   execution cost
--   system efficiency
--   agent capability
-
-------------------------------------------------------------------------
-
-# Phase III --- Empirical Validation
-
-A simulated **Digital Twin environment** enables testing of autonomous
-task execution.
-
-Performance metrics evaluate reliability and recovery capabilities.
-
-------------------------------------------------------------------------
+---
 
 # Performance Metrics
 
-Task Success Rate (TSR)
-
+**Task Success Rate (TSR)**
 TSR = Successful Tasks / Total Tasks
 
-Mean Time to Recovery (MTTR)
+**Mean Time to Recovery (MTTR)**
+Measures system resilience and fault recovery speed
 
-Measures how quickly the system detects failures and restores
-operations.
+These metrics are critical for **real-world deployment in security systems**, where reliability and responsiveness are essential.
 
-Example:
+---
 
-Total Tasks: 20\
-Successful Tasks: 18
+# Example Execution
 
-TSR: 0.90
+[Controller] Initializing system...
 
-------------------------------------------------------------------------
+[Agent A] Monitoring OSINT data streams
+[Agent B] Performing anomaly detection
 
-# Getting Started
+[Agent B] Threat signal detected
+[Agent A] Task completed successfully
 
-## Prerequisites
+[Controller] Risk escalation triggered
+[Controller] Reassigning analysis task
 
-Python 3.9+\
-Pydantic
-
-------------------------------------------------------------------------
-
-# Installation
-
-git clone https://github.com/your-username/mini-agentic.git\
-cd mini-agentic
-
-pip install pydantic
-
-------------------------------------------------------------------------
-
-# Running the Prototype
-
-python main.py
-
-System flow:
-
-Controller Initialized\
-Agents Spawned\
-Tasks Allocated\
-Agents Executing Tasks\
-Performance Metrics Generated
-
-------------------------------------------------------------------------
-
-# Example Output
-
-\[Controller\] Initializing system...
-
-\[Agent A\] Task assigned: Data Processing\
-\[Agent B\] Task assigned: API Monitoring
-
-\[Agent A\] Task completed successfully\
-\[Agent B\] Exception detected
-
-\[Controller\] Recovery protocol activated\
-\[Controller\] Reassigning task...
-
-System Metrics
-
-TSR: 0.92\
+System Metrics:
+TSR: 0.92
 MTTR: 2.1 seconds
 
-------------------------------------------------------------------------
+---
 
-# Industrial Impact
+# Application to Threat Intelligence Systems
 
-Autonomous agent systems enable:
+This prototype can be extended into an **AI-driven threat intelligence platform** capable of:
 
--   enterprise workflow automation
--   adaptive task orchestration
--   explainable AI decision-making
--   scalable digital operations
+* Automated OSINT monitoring
+* Real-time threat detection and prioritisation
+* Risk scoring and alert generation
+* Autonomous incident response support
+* Scalable deployment across distributed environments
 
-These systems support **next-generation digital transformation
-initiatives** across industry.
+---
 
-------------------------------------------------------------------------
+# Ethical AI Considerations
+
+The system design supports:
+
+* Explainable decision-making
+* Transparent task allocation logic
+* Controlled autonomy with human oversight
+* Responsible AI deployment in sensitive domains
+
+---
 
 # Future Work
 
--   reinforcement learning integration
--   multi-agent negotiation protocols
--   distributed agent networks
--   enterprise API integrations
--   autonomous planning systems
+* Reinforcement learning for adaptive policy optimisation
+* Multi-agent negotiation for conflict resolution
+* Integration with real-world OSINT APIs
+* Deployment in distributed/cloud environments
+* Human-in-the-loop decision frameworks
+* Ethical risk modelling and bias mitigation
 
-------------------------------------------------------------------------
+---
 
 # Author
 
 **Ammar Akhter Khan**
+Researcher in Agentic AI, Autonomous Systems, and Intelligent Task Orchestration
 
-Researcher in Agentic AI, Autonomous Systems, and Intelligent Task
-Orchestration.
+Focus Areas:
 
-LinkedIn\
+* AI for Cybersecurity
+* Autonomous Decision Systems
+* Multi-Agent Architectures
+* Scalable Intelligent Systems
+
+LinkedIn:
 https://www.linkedin.com/in/ammar-akhter-khan-50263b88/
 
-------------------------------------------------------------------------
+---
+
+# Summary
+
+This project represents a **foundation for AI-enabled threat intelligence systems**, demonstrating how **agentic architectures can transform security workflows** into:
+
+* Adaptive
+* Scalable
+* Autonomous
+* Ethically aligned systems
+
+It reflects the type of innovation required to build **next-generation AI platforms for real-world intelligence and risk environments**.
+
+---
 
 # Citation
 
-Khan, A. A. (2026).\
-Mini-Agentic: Autonomous Task Management Prototype.\
-Research Prototype for Agentic AI Systems.
+Khan, A. A. (2026).
+Mini-Agentic: AI-Driven Autonomous Task Orchestration for Threat Intelligence.
+Research Prototype in Agentic AI Systems.
